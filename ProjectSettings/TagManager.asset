@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - ladder
+  - coin
+  - crate
+  - activeLaser
+  - inactiveLaser
+  - spike
+  - saw
+  - movingPlatform
+  - acid
+  - bullet
+  - enemy
+  - barrel
+  - bigBullet
+  - enemyBullet
+  - switch
+  - info
+  - sawPoint
+  - enemyPoint
+  - movingPlatformPointLeft
+  - movingPlatformPointRight
+  - lever
+  - button
+  - door
+  - tutorialInfoCanvas
+  - tileTopPoint
+  - tileBottomPoint
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - groundLayers
+  - Water
+  - UI
+  - coins
+  - ladder
+  - objects
+  - activeLaser
+  - inactiveLaser
+  - lever
+  - player
+  - floor
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
